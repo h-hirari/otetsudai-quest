@@ -8,7 +8,7 @@ export default defineConfig(({ mode }) => {
       // リポジトリ名に合わせて base を設定。 
       // 例: https://user.github.io/my-quest/ なら '/my-quest/'
       // 汎用性を高めるなら './' でも動作します。
-      base: '/otestudai-quest/', 
+      base: '/otetsudai-quest/', 
       server: {
         port: 3000,
         host: '0.0.0.0',
